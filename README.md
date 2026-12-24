@@ -5,6 +5,11 @@ A point-to-point (dead-bug) DC-DC voltage booster prototype powered by a 1.5V AA
 
 - **Video Demonstration:** [YouTube Short (@TinkerVolt)](https://www.youtube.com/shorts/NziSlAwb8mY)
 
+## Photos
+| Full Setup | Circuit Close-Up | Working Output |
+| --- | --- | --- |
+| <img src="dc-dc-booster_setup.jpg" width="220" alt="Full setup" /> | <img src="dc-dc-booster_circuit.jpg" width="220" alt="Circuit close-up" /> | <img src="dc-dc-booster_output.jpg" width="220" alt="Working output" /> |
+
 ## Components Used
 - 1.5V AA battery (Eveready)
 - BD139 NPN transistor (TO-126)
