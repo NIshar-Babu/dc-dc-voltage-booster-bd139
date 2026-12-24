@@ -1,9 +1,13 @@
 # 1.5V-to-9V DC-DC Voltage Booster Prototype (BD139)
 
+[![YouTube Short](https://img.shields.io/badge/YouTube%20Short-Video-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/NziSlAwb8mY)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg?style=flat)](LICENSE)
+
 ## Overview
 A point-to-point (dead-bug) DC-DC voltage booster prototype powered by a 1.5V AA cell, using a BD139 transistor, a hand-wound ferrite toroid inductor, a 1N4007 diode, and filtering capacitors, probed on a digital multimeter.
 
 - **Video Demonstration:** [YouTube Short (@TinkerVolt)](https://www.youtube.com/shorts/NziSlAwb8mY)
+- **Bill of Materials:** [BOM.md](BOM.md)
 
 ## Photos
 | Full Setup | Circuit Close-Up | Working Output |
